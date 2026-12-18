@@ -29,7 +29,7 @@ layout:
 * 🧩 [**Discover post-install features.**](add-on.md)
 * 🤔 [**Don't know how to install a modpack?**](installation-guide.md)
 * ❓ [**Need help or found a bug?**](support.md)
-* ⚠️ [**Want to fork the Bedrock Reloaded?**](terms-of-use.md)
+* ⚠️ [**Want to fork Bedrock Reloaded?**](terms-of-use.md)
 
 <div align="center" data-full-width="false"><figure><img src="https://cdn.modrinth.com/data/cached_images/b726dffef3bff5a52af4ab17734c700754958997_0.webp" alt="Separator"><figcaption></figcaption></figure></div>
 

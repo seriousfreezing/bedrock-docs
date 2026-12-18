@@ -7,7 +7,7 @@ description: Everything you need to get playing in minutes.
 ### 💻 Client-side
 
 Learn how to install the modpack with your favorite launcher, and enjoy all features.\
-For the easiest setup and to support the project, we recommend **Modrinth Launcher** or **CurseForge App**.
+To support the modpack, we recommend **Modrinth Launcher** or **CurseForge App**.
 
 * <img src="https://cdn.modrinth.com/modrinth-new.png" alt="Modrinth App" data-size="line"> [**Modrinth Launcher**](https://support.modrinth.com/en/articles/8802250-modpacks-on-modrinth)
 * <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/15a10966-3031-4c71-9c5d-0b2aa31b1af2/dfvg2h8-3bf1d4c4-8fef-4606-b6f4-d2fbf4de86f5.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzE1YTEwOTY2LTMwMzEtNGM3MS05YzVkLTBiMmFhMzFiMWFmMlwvZGZ2ZzJoOC0zYmYxZDRjNC04ZmVmLTQ2MDYtYjZmNC1kMmZiZjRkZTg2ZjUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.jBbOAg_f1LWPV1s7zEzU-lwy1KBCCjkG5SvfOXIXaus" alt="CurseForge App" data-size="line"> [**CurseForge App**](https://www.bisecthosting.com/clients/index.php?rp=/knowledgebase/160)
@@ -16,7 +16,7 @@ For the easiest setup and to support the project, we recommend **Modrinth Launch
 
 ### 🌐 Server-side
 
-Use the Packwiz guide below to get your server up and running in minutes.\
+Use the **Packwiz** guide below to get your server up and running in minutes.\
 Prefer a visual walkthrough? [**This video**](https://www.youtube.com/watch?v=-NMW0VOgU9g) can help you get started.
 
 1. Download the [**packwiz-installer-bootstrap.jar**](https://github.com/packwiz/packwiz-installer-bootstrap/releases)
@@ -42,6 +42,6 @@ java -jar packwiz-installer-bootstrap.jar -g -s server https://raw.githubusercon
 {% endcode %}
 
 * These versions are no longer supported.\
-  List of versions: `1.21.4/1.21.5/1.21.6/1.21.8/1.21.10/1.21.11/26.1.2`
+  List of versions:`1.21.4/1.21.5/1.21.6/1.21.8/1.21.10/1.21.11/26.1.2/26.2/26.3`
 
 </details>

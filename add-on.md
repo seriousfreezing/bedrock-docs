@@ -7,7 +7,10 @@ description: Improve visuals or gameplay — your choice.
 <img src="https://cdn.modrinth.com/data/DVuhus8H/188cc7789388543d84951c8b6efd5c928c6dbf75_96.webp" alt="Days Played" data-size="line">  [**Days Played**](https://modrinth.com/mod/daysplayed)\
 Displays your total in-game days on screen.
 
-<img src="https://cdn.modrinth.com/data/Vklwtkf7/5c26c87af2b5e785556cdf3c537cdf25942b51bf_96.webp" alt="Simple Block Overlay" data-size="line">  [**Simple Block Overlay**](https://modrinth.com/mod/simple-block-overlay)\
+<img src="https://cdn.modrinth.com/data/Vklwtkf7/5c26c87af2b5e785556cdf3c537cdf25942b51bf_96.webp" alt="Simple Block Overlay" data-size="line">  [**Simple Block Overlay**](https://modrinth.com/mod/simple-block-overlay) **(1.20.x to 26.2)**\
+Replaces the default black outline with a subtle white highlight.\
+\
+[Custom Block Highlight](https://modrinth.com/mod/custom-block-highlight) **(+26.3)**\
 Replaces the default black outline with a subtle white highlight.
 
 <img src="https://cdn.modrinth.com/data/U7KwGAnT/9334040759243614f81e1f1d7619f3fe2a206aee_96.webp" alt="TouchController" data-size="line">  [**TouchController**](https://modrinth.com/mod/touchcontroller)\
